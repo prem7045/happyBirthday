@@ -469,6 +469,7 @@
     requestAnimationFrame(step);
   }
 
+  const showNote = (row, item) => {if (item.note) row.classList.add("noted");};
   async function animateStat(row, item) {
     row.classList.add("show");
     const f = $(".fill", row), v = $(".stat-val", row);
@@ -485,6 +486,7 @@
       f.style.width = clamp(val, 1, 100) + "%";
       v.textContent = fill(item.text || val + "%");
       Sound.sfx.sad();
+      showNote(row, item);
       await wait(RM ? 0 : 700);
       return;
     }
@@ -496,6 +498,7 @@
 
     if (item.gag === "overflow" && val > 100) {
       row.classList.add("overflow");
+      showNote(row, item);
       f.style.width = clamp(val / 100 * 70 + 30, 110, 190) + "%";
       if (!RM) countUp(v, 100, val, 900);
       Sound.sfx.boing();
@@ -506,6 +509,7 @@
       Sound.sfx.sparkle();
     }
     v.textContent = fill(item.text || val + "%");
+    showNote(row, item);
   }
 
   async function runReport(ep) {

@@ -329,7 +329,7 @@ body[data-page="5"] {
   background: linear-gradient(90deg, var(--pink), var(--rose));
   transition: width 1s cubic-bezier(.3,.9,.3,1);
 }
-.stat-note { display: none; margin-top: 4px; font-size: .82rem; font-weight: 600; color: #d6345d; }
+.stat-note { display: none; margin-top: 4px; font-size: .82rem; font-weight: 600; color: #7357d1; }
 
 .stat.overflow { animation: errShake .4s 2; }
 .stat.overflow .fill {
@@ -337,7 +337,8 @@ body[data-page="5"] {
   background: repeating-linear-gradient(45deg, #ff5d7d 0 8px, #ff9a62 8px 16px);
   transition: width 1.2s cubic-bezier(.2,1.5,.4,1);
 }
-.stat.overflow .stat-note { display: block; animation: popIn .4s; }
+.stat.noted .stat-note { display: block; animation: popIn .4s; }
+.stat.overflow .stat-note { color: #d6345d; }
 @keyframes errShake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 
 .stat.loading .fill {
