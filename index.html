@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday! 🎂</title>
+  <meta name="description" content="A tiny surprise, made with love.">
+  <meta property="og:title" content="🎁 A tiny surprise for you">
+  <meta property="og:description" content="Open me. Sound on! 🔊">
+  <meta name="theme-color" content="#ffd3e1">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="1">
+
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+
+  <header class="hud">
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <button class="sound-btn" id="soundBtn" type="button" aria-label="Sound on or off">🔊</button>
+  </header>
+
+  <main>
+
+    <!-- ============ 1 · SPECIAL DELIVERY ============ -->
+    <section class="page p1 active" id="p1" aria-label="Special delivery">
+      <div class="page-inner">
+        <div class="mochi-row"><div class="mochi"></div><p class="bubble" aria-live="polite"></p></div>
+
+        <div class="p1-before">
+          <h1 class="title">You've got a <span class="hl">package!</span></h1>
+        </div>
+        <div class="p1-after">
+          <h1 class="title wavy" id="wavy"></h1>
+          <p class="sub">Today is officially <b>your</b> day. 👑</p>
+        </div>
+
+        <button class="gift" id="gift" type="button" aria-label="Open the gift">
+          <span class="gift-glow"></span>
+          <span class="gift-box"></span>
+          <span class="gift-lid"><span class="bow"><span class="knot"></span></span></span>
+          <span class="gift-tag">To: <b class="js-name"></b></span>
+        </button>
+        <p class="hint" id="giftHint">tap the box 👆</p>
+
+        <div class="actions"><button class="btn next" type="button" data-next>Let's gooo →</button></div>
+      </div>
+    </section>
+
+    <!-- ============ 2 · OFFICIAL BIRTHDAY REPORT ============ -->
+    <section class="page p2" id="p2" aria-label="Official birthday report">
+      <div class="page-inner">
+        <div class="mochi-row"><div class="mochi"></div><p class="bubble" aria-live="polite"></p></div>
+
+        <div class="clipboard" id="clipboard">
+          <div class="clip"></div>
+          <div class="paper">
+            <h2 class="paper-title">Official Birthday Report</h2>
+            <p class="paper-meta">Subject: <b class="js-name"></b> · Age: <b>classified 🤫</b><br>Status: <b>one year cuter</b></p>
+            <ul class="stats" id="stats"></ul>
+            <div class="signoff">
+              <div class="sig"><span class="sig-line">Mochi 🐾</span><small>Chief Birthday Scientist</small></div>
+              <div class="stamp" id="stamp">Certified<br>Legend</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions"><button class="btn next" type="button" data-next>Show me more →</button></div>
+      </div>
+    </section>
+
+    <!-- ============ 3 · THE CUTIE GALLERY ============ -->
+    <section class="page p3" id="p3" aria-label="The cutie gallery">
+      <div class="page-inner wide">
+        <div class="mochi-row"><div class="mochi"></div><p class="bubble" aria-live="polite"></p></div>
+        <h1 class="title">The <span class="hl">Cutie</span> Gallery 📸</h1>
+        <div class="garland" id="garland" aria-hidden="true"></div>
+        <div class="polaroids" id="polaroids"></div>
+        <p class="hint">tap a photo to zoom 🔍</p>
+        <div class="actions"><button class="btn next" type="button" data-next>Okay okay… cake time 🎂</button></div>
+      </div>
+    </section>
+
+    <!-- ============ 4 · MAKE A WISH ============ -->
+    <section class="page p4" id="p4" aria-label="Make a wish">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="page-inner">
+        <div class="mochi-row"><div class="mochi"></div><p class="bubble" aria-live="polite"></p></div>
+        <h1 class="title">Make a wish, <span class="js-name"></span> ✨</h1>
+
+        <div class="cake-stage" id="cakeStage">
+          <div class="cake-glow"></div>
+          <svg class="cake-svg" id="cakeSvg" viewBox="0 0 260 200" aria-hidden="true"></svg>
+          <div class="candles" id="candles"></div>
+        </div>
+
+        <div class="blow-ui">
+          <button class="btn primary" id="blowBtn" type="button">I'm ready to blow 🌬️</button>
+          <div class="meter" id="meter" hidden>
+            <div class="meter-fill" id="meterFill"></div>
+            <div class="meter-mark"></div>
+          </div>
+          <p class="status" id="cakeStatus" aria-live="polite"></p>
+        </div>
+
+        <div class="actions"><button class="btn next" type="button" data-next>One last thing 💌</button></div>
+      </div>
+      <div class="dimmer" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ 5 · THE LETTER ============ -->
+    <section class="page p5" id="p5" aria-label="A letter for you">
+      <div class="page-inner">
+        <div class="mochi-row"><div class="mochi"></div><p class="bubble" aria-live="polite"></p></div>
+        <h1 class="title">One last <span class="hl">thing…</span> 💌</h1>
+
+        <div class="env-stage" id="envStage">
+          <button class="envelope" id="envelope" type="button" aria-label="Open your letter">
+            <span class="env-back"></span>
+            <span class="env-paper"><span>for <b class="js-name"></b> 💖</span></span>
+            <svg class="env-front" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M3 12 L150 114 L297 12 V186 Q297 197 286 197 H14 Q3 197 3 186 Z" fill="#ffc6d6" stroke="#4a2c3d" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+              <path d="M8 192 L128 102 M292 192 L172 102" fill="none" stroke="#4a2c3d" stroke-width="2.5" stroke-linecap="round" opacity=".3" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <span class="env-flap">
+              <svg viewBox="0 0 300 124" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M3 3 H297 L163 115 Q150 125 137 115 Z" fill="#ff9fbd" stroke="#4a2c3d" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </span>
+            <span class="env-seal">♥</span>
+          </button>
+          <p class="hint">tap to open 👆</p>
+        </div>
+
+        <article class="letter" id="letter">
+          <span class="tape tape-l" style="--tc:#ffd166"></span>
+          <span class="tape tape-r" style="--tc:#7ee0b5"></span>
+          <div id="letterBody"></div>
+        </article>
+        <p class="hint" id="skipHint" hidden>tap the letter to skip ⏩</p>
+
+        <div class="actions">
+          <button class="btn next" type="button" data-replay>Replay the madness 🔁</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="balloons" id="balloons"></div>
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+    <figure class="lb-card"><div class="lb-pic" id="lbPic"></div><figcaption id="lbCap"></figcaption></figure>
+  </div>
+
+  <div class="wipe" id="wipe" aria-hidden="true">
+    <div class="wipe-inner"><div class="mochi mini"></div><p id="wipeText">Loading more cuteness…</p></div>
+  </div>
+
+  <noscript><p style="padding:2rem;text-align:center">Please turn on JavaScript to open your surprise 🎁</p></noscript>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
