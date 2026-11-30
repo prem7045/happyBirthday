@@ -52,9 +52,9 @@ window.BIRTHDAY = {
     greeting: "Dear {name},",
     paragraphs: [                                                          // ✏️ EDIT ME
       "Happy birthday to the girl who turns ordinary days into the best stories! 🎉",
-      "Thank you for the endless laughs, the late-night talks, and for always being there — even when I'm being the most annoying human alive.",
+      "Thank you for the endless laughs, the late-night talks, and for always being there, even when I'm being the most annoying human alive.",
       "This year I hope you get everything you deserve: big dreams coming true, tiny everyday joys, good hair days, cozy naps, and way too much cake.",
-      "Never stop being your wonderfully weird self. The world is brighter with you in it — and I'm the luckiest person ever to call you my best friend. 💖",
+      "Never stop being your wonderfully weird self. The world is brighter with you in it, and I'm the luckiest person ever to call you my best friend. 💖",
     ],
     signoff: "Love you loads,",
     sign: "{from}",
