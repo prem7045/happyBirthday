@@ -1,0 +1,3 @@
+Put HER photos here as 1.jpg, 2.jpg, 3.jpg ... (JPG or PNG, not HEIC).
+Instagram / WhatsApp DP / photos she sent you all work.
+Then edit the captions in config.js.
